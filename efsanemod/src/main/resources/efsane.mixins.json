@@ -1,0 +1,11 @@
+{
+ "required": true,
+ "package": "com.efsane.mod.mixin",
+ "compatibilityLevel": "JAVA_17",
+ "client": [
+  "DanceMixin"
+ ],
+ "injectors": {
+  "defaultRequire": 1
+ }
+}

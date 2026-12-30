@@ -1,0 +1,8 @@
+JAR NASIL ALINIR (GitHub, ucretsiz)
+1. github.com'da hesap ac, yeni bir depo (repository) olustur.
+2. Bu klasorun ICINDEKI her seyi yukle (Add file > Upload files).
+3. .github klasoru yuklenmezse: Add file > Create new file, ad olarak
+   .github/workflows/build.yml yaz, build.yml.txt icerigini yapistir.
+4. Actions sekmesi > build > yesil tik > efsanemod-jar indir ve zipten cikar.
+5. efsanemod-1.0.0.jar (sources olmayan) ve Fabric API'yi mods klasorune koy.
+Kirmizi carpi cikarsa hata yazisini Claude'a gonder.
